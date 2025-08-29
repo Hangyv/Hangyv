@@ -3,6 +3,9 @@
 
 ### :rocket: Interests & Skills
 
+<img src="https://raw.githubusercontent.com/Hangyv/Hangyv/refs/heads/main/xiaole.gif" height="100%" align="right">
+
+
 I'm passionate about a few things:
 
 [![](https://img.shields.io/badge/-Git-f05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
